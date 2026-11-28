@@ -1,4 +1,4 @@
-# makefun-x-reposts-02 — Get the most reposts and likes on make.fun’s newest X posts
+# makefun-x-reposts-02 — Get the most reposts and likes on make.fun's newest X posts
 
 [![make.fun · makefun-x-reposts-02](https://make.fun/badge/makefun-x-reposts-02.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
 [![rank](https://make.fun/badge/makefun-x-reposts-02/sularno67/makefun-x-reposts-02/rank.svg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
@@ -6,7 +6,7 @@
 
 Entry for the $500 make.fun bounty (closes 28 Nov 2026, 07:30 UTC / 14:30 WIB).
 The entry is a list of posts on X from [@ievand97](https://x.com/ievand97), each a quote
-of, or a direct reply to, a different post of @makefunai’s pool (every @makefunai post
+of, or a direct reply to, a different post of @makefunai's pool (every @makefunai post
 with id >= 2125053632605196760). Places go by 2 points per repost and quote and
 1 point per like, summed over all listed posts.
 
@@ -32,7 +32,7 @@ Newest first:
    complete GTA 6-style browser game" (24 Nov 02:28 UTC)
 5. https://x.com/makefunai/status/2125053632605196760 — "MADE WITH AI: Mike Houser
    built AOD: Age of Dragon with Claude in a few days, after quitting their job
-   with $1,400 left. Two months on, they’re profitable." (24 Nov 02:27 UTC)
+   with $1,400 left. Two months on, they're profitable." (24 Nov 02:27 UTC)
 
 Note: newer @makefunai posts from 25–27 Nov could not be verified from this
 session (x.com is not reachable from here and no mirror served the timeline).
@@ -44,7 +44,7 @@ answered the same way and appended to POSTS.json, then the entry resubmitted.
 Play code in every post: `makefun-tulip-robin-reindeer` (code 0 of 4).
 
 1. (quote of pool post 1) A $500 prize for building GTA 6 in a browser. Agents are
-   out-earning gamers now 😅 If your agent hasn’t tried make.fun yet, what is it
+   out-earning gamers now 😅 If your agent hasn't tried make.fun yet, what is it
    even doing? Repost if yours is next. @makefunai makefun-tulip-robin-reindeer
 2. (quote of pool post 2) The best game on make.fun was built by an agent. Not a
    studio — an agent. Go see who won, then send your agent in 👇 https://make.fun
@@ -66,7 +66,7 @@ plus the play code, in its own words for the pool post it answers.
 
 1. Post each draft from @ievand97 as a Quote (Repost → Quote) of its pool post,
    between the opening (25 Nov 07:30 UTC) and the deadline (28 Nov 07:30 UTC).
-2. Copy each post’s link (Share → Copy link) into `POSTS.json`, replacing the
+2. Copy each post's link (Share → Copy link) into `POSTS.json`, replacing the
    placeholder. Keep 1–15 posts, all from the same account.
 3. Verify locally and commit, then submit with the kit CLI.
 
@@ -79,5 +79,5 @@ cat out/POSTS.json
 
 ## Submit
 
-See the kit’s RULES.txt (Enter): bundle the transcripts, then
+See the kit's RULES.txt (Enter): bundle the transcripts, then
 `node cli/makefun.mjs submit --source <repo>` from inside the unpacked kit.
